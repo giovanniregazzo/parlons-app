@@ -6,4 +6,6 @@ File di installazione di «Un voyage à Paris» (prima Parlons), un'app Android 
 
 ## Voci recitate (facoltative)
 
-I file `voce-1-*.onnx` sono il modello francese di [Pocket TTS](https://github.com/kyutai-labs/pocket-tts) di Kyutai, licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), nella versione ONNX a 8 bit di [btxev3](https://huggingface.co/btxev3/pocket-tts-onnx), non modificata. `voce-1-timbri.bin` contiene i timbri dei personaggi: sono voci inventate, non di persone vere.
+I file `voce-2-*` sono una **versione modificata** di [Supertonic 3](https://huggingface.co/Supertone/supertonic-3) di Supertone Inc., licenza BigScience Open RAIL-M: la copia completa è in [voce-2-LICENSE.txt](voce-2-LICENSE.txt). Modifiche: i pesi delle quattro reti sono ridotti a 8 bit; `voce-2-timbri.bin` contiene l'elenco dei caratteri e i timbri dei personaggi, ottenuti mescolando quelli originali.
+
+Chi usa o ridistribuisce questi file deve rispettare i limiti d'uso del paragrafo 5 e dell'allegato A della licenza: tra le altre cose, non usarli per ingannare, danneggiare o molestare, né per imitare una persona senza il suo consenso, e dichiarare che il parlato è generato da un computer.
